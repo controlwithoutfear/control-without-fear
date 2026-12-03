@@ -1,0 +1,5 @@
+# Optional: Python simulation for videos that include a python/ folder
+numpy
+matplotlib
+control
+# manim  # only if you want to render the animations (needs ffmpeg; see Manim docs)
