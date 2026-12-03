@@ -1,0 +1,40 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.mex*
+*.mlappinstall
+*.mlproj
+*.slxc
+*.autosave
+*.smv
+slprj/
+sccprj/
+*_grt_rtw/
+*_ert_rtw/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Manim render output
+media/
+partial_movie_files/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials (never commit)
+client_secret.json
+*token*.json
+.env.*
