@@ -1,0 +1,22 @@
+== 1. Porcentaje de la respuesta al escalón (K=1, tau=10 s) ==
+t = 0.5 tau  ->  39.35 %
+t = 1 tau  ->  63.21 %
+t = 2 tau  ->  86.47 %
+t = 3 tau  ->  95.02 %
+t = 4 tau  ->  98.17 %
+t = 5 tau  ->  99.33 %
+
+== 2. step_info ==
+Tiempo de subida 10-90 %: 21.972 s (teoría 2.197 tau = 21.972 s)
+Tiempo de asentamiento 2 %: 39.121 s (teoría 3.912 tau = 39.120 s)
+Pendiente inicial: 0.1000 (teoría K/tau = 0.1000)
+Polo en s = -0.100 (teoría -1/tau = -0.100)
+
+== 3. Ejemplos ==
+RC: tau = 1.00 s; v(1 s) = 3.16 V; v(3 s) = 4.75 V; v(5 s) = 4.966 V
+Calentador: K = 0.50 C/%; T(tau=40 s) = 38.96 C (teoría 38.96); T(100 s) = 47.54 C
+Tanque: tau = A*R = 60 s; h_final = 0.30 m; h(180 s) = 0.285 m (95.0 %)
+
+== 4. Identificación (datos sintéticos con ruido, semilla fija) ==
+Valor final medido: 49.84 C; K estimada: 0.497 C/% (verdadera 0.500)
+tau por 63.2 %: 39.9 s; tau por regresión log: 37.5 s (verdadera 40 s)

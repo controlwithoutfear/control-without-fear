@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Control Without Fear",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 230.4, "left": 0, "rotate": 180, "attrs": {"value": "477"} },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": 230.4, "left": 96, "rotate": 180, "attrs": {"value": "512"} },
+    { "type": "wokwi-ntc-temperature-sensor", "id": "ntc1", "top": 230.4, "left": 182.4, "attrs": {"temperature": "22"} },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 326.4, "left": 19.2, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": 364.8, "left": 163.2, "attrs": {"value": "220"} },
+    { "type": "wokwi-led", "id": "led1", "top": 326.4, "left": 230.4, "attrs": {"color": "red"} }
+  ],
+  "connections": [
+    [ "uno:5V", "pot1:VCC", "red", ["v19.20", "h-133.41", "v26.79"] ],
+    [ "uno:5V", "pot2:VCC", "red", ["v19.20", "h-37.41", "v26.79"] ],
+    [ "uno:5V", "ntc1:VCC", "red", ["v19.20", "h166.40", "v55.50", "h-9"] ],
+    [ "uno:5V", "relay1:VCC", "red", ["v19.20", "h-179.20", "v106.10", "h38.40", "v28.30"] ],
+    [ "uno:GND.2", "pot1:GND", "black", ["v28.80", "h-122.91", "v17.19"] ],
+    [ "uno:GND.2", "pot2:GND", "black", ["v28.80", "h-26.91", "v17.19"] ],
+    [ "uno:GND.2", "ntc1:GND", "black", ["v28.80", "h156.90", "v36.30", "h-9"] ],
+    [ "uno:GND.3", "relay1:GND", "black", ["v28.80", "h-207.80", "v91.70", "h48", "v42.83"] ],
+    [ "pot1:SIG", "uno:A0", "green", ["v-11.89", "h171.41", "v-34.10"] ],
+    [ "pot2:SIG", "uno:A1", "gold", ["v-31.09", "h84.91", "v-14.90"] ],
+    [ "ntc1:OUT", "uno:A2", "orange", ["h9", "v-69.50", "h-99.40", "v-14.90"] ],
+    [ "uno:7", "relay1:IN", "blue", ["v-23.40", "h-227.40", "v336", "h57.60", "v42.97"] ],
+    [ "uno:8", "r1:1", "purple", ["v-33", "h163", "v417.60", "h-172.80", "v-23.15"] ],
+    [ "r1:2", "led1:A", "purple", ["h33.40", "v-2.05"] ],
+    [ "led1:C", "uno:GND.1", "black", ["v34.80", "h100.20", "v-436.80", "h-230.10", "v42.60"] ]
+  ],
+  "dependencies": {}
+}

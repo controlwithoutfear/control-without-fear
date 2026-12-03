@@ -16,13 +16,16 @@ control-without-fear/
 ├── LICENSE                  # MIT (solo el código de este repo)
 ├── requirements.txt         # dependencias opcionales de Python
 └── videos/
-    └── 001-que-es-un-sistema-de-control/
+    ├── 001-que-es-un-sistema-de-control/
+    ├── 021-respuesta-temporal-de-primer-orden/
+    └── 043-termostato-on-off-con-histeresis/
         ├── README.md
         ├── matlab/          # scripts .m
         ├── simulink/        # instrucciones para armar el modelo .slx
         ├── python/          # simulación equivalente y gráficas
         ├── manim/           # escenas de animación
-        └── diagrams/        # diagramas SVG y PNG
+        ├── diagrams/        # diagramas SVG y PNG
+        └── wokwi/           # (solo videos con Arduino) sketch.ino + diagram.json
 ```
 
 Cada video tiene su propia carpeta `videos/NNN-slug/`. Conforme se publiquen más episodios, se irán añadiendo carpetas y filas a la tabla de abajo.
@@ -36,6 +39,8 @@ En videos posteriores también aparecerán carpetas para Arduino (simulable en [
 | # | Título | Carpeta | Herramientas |
 |---|--------|---------|--------------|
 | 001 | [¿Qué es un Sistema de Control? Lazo Abierto vs Lazo Cerrado](videos/001-que-es-un-sistema-de-control/) | [`videos/001-que-es-un-sistema-de-control`](videos/001-que-es-un-sistema-de-control/) | MATLAB, Simulink, Python |
+| 021 | [Respuesta de Primer Orden y Constante de Tiempo (τ): el 63.2 % Explicado](videos/021-respuesta-temporal-de-primer-orden/) | [`videos/021-respuesta-temporal-de-primer-orden`](videos/021-respuesta-temporal-de-primer-orden/) | MATLAB, Simulink, Python, Manim |
+| 043 | [Termostato con Histéresis en Arduino: Proyecto Paso a Paso en Wokwi](videos/043-termostato-on-off-con-histeresis/) | [`videos/043-termostato-on-off-con-histeresis`](videos/043-termostato-on-off-con-histeresis/) | Arduino (Wokwi), MATLAB, Simulink, Python |
 
 El enlace de YouTube de cada episodio se añadirá aquí cuando el video esté publicado.
 
@@ -66,7 +71,7 @@ Las gráficas se guardan junto al script.
 
 ### Wokwi
 
-Todavía no hay proyectos de Arduino en este repositorio (el video #001 es solo teoría y simulación de la planta). Cuando un episodio incluya código para Arduino o ESP32, la carpeta del video tendrá un proyecto listo para abrir en [Wokwi](https://wokwi.com/) (y, si aplica, en Tinkercad), sin hardware físico.
+El video #043 incluye un proyecto de Arduino Uno listo para abrir en [Wokwi](https://wokwi.com/) (sin hardware físico): entra a `videos/043-termostato-on-off-con-histeresis/wokwi/` y sigue su `README.md` (crear un proyecto Arduino Uno, pegar `sketch.ino` y `diagram.json`, y pulsar Start). Los demás videos con Arduino o ESP32 seguirán el mismo formato.
 
 ### Animaciones (Manim, opcional)
 
@@ -105,6 +110,8 @@ Each episode lives under `videos/NNN-slug/` with, when relevant, `matlab/`, `sim
 | # | Title | Folder | Tools |
 |---|-------|--------|-------|
 | 001 | [What Is a Control System? Open Loop vs Closed Loop](videos/001-que-es-un-sistema-de-control/) | [`videos/001-que-es-un-sistema-de-control`](videos/001-que-es-un-sistema-de-control/) | MATLAB, Simulink, Python |
+| 021 | [First-Order Response and Time Constant (τ): The 63.2% Rule Explained](videos/021-respuesta-temporal-de-primer-orden/) | [`videos/021-respuesta-temporal-de-primer-orden`](videos/021-respuesta-temporal-de-primer-orden/) | MATLAB, Simulink, Python, Manim |
+| 043 | [Thermostat with Hysteresis on Arduino: Step-by-Step Wokwi Project](videos/043-termostato-on-off-con-histeresis/) | [`videos/043-termostato-on-off-con-histeresis`](videos/043-termostato-on-off-con-histeresis/) | Arduino (Wokwi), MATLAB, Simulink, Python |
 
 YouTube links will be added here when each episode is published.
 
@@ -123,7 +130,7 @@ python videos/001-que-es-un-sistema-de-control/python/sim_lazo_abierto_vs_cerrad
 
 Plots are written next to the script.
 
-**Wokwi.** There are no Arduino projects yet (episode #001 is theory and plant simulation only). Future episodes that use Arduino or ESP32 will include a project you can open in [Wokwi](https://wokwi.com/).
+**Wokwi.** Episode #043 includes an Arduino Uno project for [Wokwi](https://wokwi.com/) (no hardware needed): see `videos/043-termostato-on-off-con-histeresis/wokwi/README.md` (create an Arduino Uno project, paste `sketch.ino` and `diagram.json`, press Start). Future Arduino or ESP32 episodes will follow the same format.
 
 **Manim (optional).** `pip install manim`, then from the episode’s `manim/` folder, for example: `manim -pqh escena_lazo_cerrado.py LazoAbiertoACerrado`. You need `ffmpeg`; see the [Manim Community install guide](https://docs.manim.community/en/stable/installation.html) if pycairo or pango fails.
 

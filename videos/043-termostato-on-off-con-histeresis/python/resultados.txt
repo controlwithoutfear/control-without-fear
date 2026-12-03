@@ -1,0 +1,18 @@
+== 1. Un tramo con el calefactor encendido (python-control) ==
+Subir de 21 a 23 C con exterior 10 C: python-control 301.6 s; fórmula 301.6 s
+Bajar de 23 a 21 C: fórmula 200.5 s; periodo 502.0 s (8.37 min); ciclo de trabajo 60.1 %; 7.17 ciclos/hora
+
+== 2. Simulación de 3 h (dt = 1 s) ==
+Fase 1 (exterior 10 C): periodo 503 s (fórmula 502 s), ciclo de trabajo 59.4 % (fórmula 60.1 %), T entre 21.00 y 23.01 C
+Fase 2 (exterior 5 C):  periodo 977 s (fórmula 973 s), ciclo de trabajo 85.3 % (fórmula 85.5 %), T entre 20.99 y 23.00 C
+Conmutaciones totales (encendido+apagado): 31
+
+== 3. Efecto de la histéresis H (exterior 10 C, 3 h, sin ruido; H = 0 con 0.15 C de ruido) ==
+H = 0.25: periodo 128 s (fórmula 125 s), 28.2 ciclos/h, oscilación de 0.51 C
+H = 0.5: periodo 253 s (fórmula 250 s), 14.3 ciclos/h, oscilación de 1.02 C
+H = 1.0: periodo 503 s (fórmula 502 s), 7.2 ciclos/h, oscilación de 2.01 C
+H = 2.0: periodo 1018 s (fórmula 1017 s), 3.5 ciclos/h, oscilación de 4.01 C
+Con ruido de medida de 0.15 C durante 1 h: H = 0 -> 1738 conmutaciones; H = 1 -> 18 conmutaciones
+
+== 4. Sketch de Arduino (traza del arnés de pruebas, 180 s reales = 3 h simuladas) ==
+Periodo del sketch en la fase 1: 510 s (fórmula 502 s); T entre 21.06 y 22.95 C
