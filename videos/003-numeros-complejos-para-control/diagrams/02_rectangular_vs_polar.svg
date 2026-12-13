@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T16:20:07.454511</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #0b1f3a"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 55.296 409.6512 
+L 405.504 409.6512 
+Q 416.5632 409.6512 416.5632 398.592 
+L 416.5632 158.976 
+Q 416.5632 147.9168 405.504 147.9168 
+L 55.296 147.9168 
+Q 44.2368 147.9168 44.2368 158.976 
+L 44.2368 398.592 
+Q 44.2368 409.6512 55.296 409.6512 
+z
+" clip-path="url(#p7edc6d8ffa)" style="fill: #10294b; stroke: #2f80ed; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 516.096 409.6512 
+L 866.304 409.6512 
+Q 877.3632 409.6512 877.3632 398.592 
+L 877.3632 158.976 
+Q 877.3632 147.9168 866.304 147.9168 
+L 516.096 147.9168 
+Q 505.0368 147.9168 505.0368 158.976 
+L 505.0368 398.592 
+Q 505.0368 409.6512 516.096 409.6512 
+z
+" clip-path="url(#p7edc6d8ffa)" style="fill: #10294b; stroke: #f5a623; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 424.091475 251.136 
+Q 460.798183 251.136 494.150788 251.136 
+" clip-path="url(#p7edc6d8ffa)" style="fill: none; stroke: #f5a623; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 485.350788 246.736 
+L 494.150788 251.136 
+L 485.350788 255.536 
+z
+" clip-path="url(#p7edc6d8ffa)" style="fill: #f5a623; stroke: #f5a623; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 497.508525 297.216 
+Q 460.801817 297.216 427.449212 297.216 
+" clip-path="url(#p7edc6d8ffa)" style="fill: none; stroke: #2f80ed; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 436.249212 301.616 
+L 427.449212 297.216 
+L 436.249212 292.816 
+z
+" clip-path="url(#p7edc6d8ffa)" style="fill: #2f80ed; stroke: #2f80ed; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 138.24 506.4192 
+L 783.36 506.4192 
+Q 794.4192 506.4192 794.4192 495.36 
+L 794.4192 444.672 
+Q 794.4192 433.6128 783.36 433.6128 
+L 138.24 433.6128 
+Q 127.1808 433.6128 127.1808 444.672 
+L 127.1808 495.36 
+Q 127.1808 506.4192 138.24 506.4192 
+z
+" clip-path="url(#p7edc6d8ffa)" style="fill: #10294b; stroke: #2eb67d; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="460.8" y="45.922922" transform="rotate(-0 460.8 45.922922)">Dos formas de escribir lo mismo</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #94a3b8" x="460.8" y="83.61547" transform="rotate(-0 460.8 83.61547)">Rectangular para sumar y restar, polar para multiplicar y dividir</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f80ed" x="230.4" y="193.15275" transform="rotate(-0 230.4 193.15275)">Rectangular</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="230.4" y="257.66475" transform="rotate(-0 230.4 257.66475)">z = a + jb</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #94a3b8" transform="translate(174.6775 318.079)">a = parte real</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #94a3b8" transform="translate(147.05625 340.479)">b = parte imaginaria</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f5a623" x="691.2" y="195.5715" transform="rotate(-0 691.2 195.5715)">Polar</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="691.2" y="260.212875" transform="rotate(-0 691.2 260.212875)">z = r ∠ θ</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #94a3b8" transform="translate(617.13625 318.399)">r = módulo (largo)</text>
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #94a3b8" transform="translate(558.70625 340.799)">θ = ángulo (hacia dónde apunta)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f5a623" x="460.8" y="223.294922" transform="rotate(-0 460.8 223.294922)">r = √(a²+b²)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2f80ed" transform="translate(425.520234 325.269344)">a = r·cos θ</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #2f80ed" transform="translate(424.809297 343.469344)">b = r·sen θ</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="460.8" y="475.184594" transform="rotate(-0 460.8 475.184594)">3 + 4j  =  5 ∠ 53.13°        2 ∠ 30°  =  1.7321 + 1j</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7edc6d8ffa">
+   <rect x="0" y="0" width="921.6" height="518.4"/>
+  </clipPath>
+ </defs>
+</svg>
