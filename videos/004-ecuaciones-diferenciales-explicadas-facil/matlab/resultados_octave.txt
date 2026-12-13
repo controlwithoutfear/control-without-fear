@@ -1,0 +1,14 @@
+Pendiente inicial = -0.1167 C/s = -7.0 C por minuto
+T(600 s) exacta = 45.7516 C ; T(1800 s) exacta = 23.4851 C
+ode45 contra formula, error maximo = 1.04e-09 C
+   dt (s)   T_euler(1800 s)   error
+    300          21.0938   2.3913
+     60          22.9674   0.5177
+     10          23.3981   0.0870
+      1          23.4764   0.0087
+y(100) = 6.3212 ; y(300) = 9.5021 ; y(inf) = 10.0 C  -> T final = 30.0 C
+raices de m s^2 + c s + k : -0.2500 +1.9843j
+periodo de oscilacion = 3.1664 s
+F = 1 N: valor final F/k = 0.2500 ; x(30) = 0.2501 ; pico = 0.4183 m en t = 1.58 s
+q_in = 0.1 : h(inf) = 4.0 m ; h(4000 s) simulado = 4.0000 m
+q_in = 0.2 : h(inf) = 16.0 m ; h(4000 s) simulado = 16.0000 m

@@ -39,6 +39,8 @@ En videos posteriores también aparecerán carpetas para Arduino (simulable en [
 | # | Título | Carpeta | Herramientas |
 |---|--------|---------|--------------|
 | 001 | [¿Qué es un Sistema de Control? Lazo Abierto vs Lazo Cerrado](videos/001-que-es-un-sistema-de-control/) | [`videos/001-que-es-un-sistema-de-control`](videos/001-que-es-un-sistema-de-control/) | MATLAB, Simulink, Python |
+| 003 | [Números Complejos para Control: Plano Complejo y Forma Polar (Paso a Paso)](videos/003-numeros-complejos-para-control/) | [`videos/003-numeros-complejos-para-control`](videos/003-numeros-complejos-para-control/) | MATLAB, Python, Manim |
+| 004 | [Ecuaciones Diferenciales Explicadas Fácil: Qué Son y Cómo Modelan Sistemas](videos/004-ecuaciones-diferenciales-explicadas-facil/) | [`videos/004-ecuaciones-diferenciales-explicadas-facil`](videos/004-ecuaciones-diferenciales-explicadas-facil/) | MATLAB, Python, Manim |
 | 021 | [Respuesta de Primer Orden y Constante de Tiempo (τ): el 63.2 % Explicado](videos/021-respuesta-temporal-de-primer-orden/) | [`videos/021-respuesta-temporal-de-primer-orden`](videos/021-respuesta-temporal-de-primer-orden/) | MATLAB, Simulink, Python, Manim |
 | 043 | [Termostato con Histéresis en Arduino: Proyecto Paso a Paso en Wokwi](videos/043-termostato-on-off-con-histeresis/) | [`videos/043-termostato-on-off-con-histeresis`](videos/043-termostato-on-off-con-histeresis/) | Arduino (Wokwi), MATLAB, Simulink, Python |
 
@@ -110,6 +112,8 @@ Each episode lives under `videos/NNN-slug/` with, when relevant, `matlab/`, `sim
 | # | Title | Folder | Tools |
 |---|-------|--------|-------|
 | 001 | [What Is a Control System? Open Loop vs Closed Loop](videos/001-que-es-un-sistema-de-control/) | [`videos/001-que-es-un-sistema-de-control`](videos/001-que-es-un-sistema-de-control/) | MATLAB, Simulink, Python |
+| 003 | [Complex Numbers for Control Systems: Complex Plane and Polar Form (Step by Step)](videos/003-numeros-complejos-para-control/) | [`videos/003-numeros-complejos-para-control`](videos/003-numeros-complejos-para-control/) | MATLAB, Python, Manim |
+| 004 | [Differential Equations Made Easy: What They Are and How They Model Systems](videos/004-ecuaciones-diferenciales-explicadas-facil/) | [`videos/004-ecuaciones-diferenciales-explicadas-facil`](videos/004-ecuaciones-diferenciales-explicadas-facil/) | MATLAB, Python, Manim |
 | 021 | [First-Order Response and Time Constant (τ): The 63.2% Rule Explained](videos/021-respuesta-temporal-de-primer-orden/) | [`videos/021-respuesta-temporal-de-primer-orden`](videos/021-respuesta-temporal-de-primer-orden/) | MATLAB, Simulink, Python, Manim |
 | 043 | [Thermostat with Hysteresis on Arduino: Step-by-Step Wokwi Project](videos/043-termostato-on-off-con-histeresis/) | [`videos/043-termostato-on-off-con-histeresis`](videos/043-termostato-on-off-con-histeresis/) | Arduino (Wokwi), MATLAB, Simulink, Python |
 

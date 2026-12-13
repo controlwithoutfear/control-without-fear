@@ -1,0 +1,25 @@
+|z1| = 5.0000   angulo = 53.1301 grados
+|z2| = 1.4142   angulo = -45.0000 grados
+z1 + z2 =
+ 4 + 3i
+z1 - z2 =
+ 2 + 5i
+z1*conj(z1) = 25.0   (|z1|^2 = 25.0)
+z1*z2 = 7+1i   |.| = 7.0711   angulo = 8.1301
+|z1|*|z2| = 7.0711   angulo1 + angulo2 = 8.1301
+z1/z2 = -0.5+3.5i   |.| = 3.5355   angulo = 98.1301
+2 angulo 30 grados = 1.7321 + 1.0000j
+atan(b/a) = -45.0 (MAL)   atan2(b,a) = 135.0 (BIEN)
+e^(j*  0 grados) = 1.0000 +0.0000j
+e^(j* 45 grados) = 0.7071 +0.7071j
+e^(j* 90 grados) = 0.0000 +1.0000j
+e^(j*180 grados) = -1.0000 +0.0000j
+raices de s^2+2s+5 :
+  -1 + 2i  -1 - 2i
+raices de s^3+3s^2+7s+5 :
+  -1 + 2i  -1 - 2i  -1 + 0i
+e^((-1+2j)t) en t=1 : -0.1531 +0.3345j
+envolvente e^-t en t = pi : 0.0432
+w =  0.1   |g| = 0.9950   angulo =   -5.71 grados
+w =  1.0   |g| = 0.7071   angulo =  -45.00 grados
+w = 10.0   |g| = 0.0995   angulo =  -84.29 grados

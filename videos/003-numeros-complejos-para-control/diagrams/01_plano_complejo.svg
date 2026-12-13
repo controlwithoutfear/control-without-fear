@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T16:20:07.373388</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #0b1f3a"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 64.512 483.3792 
+L 543.744 483.3792 
+Q 554.8032 483.3792 554.8032 472.32 
+L 554.8032 103.68 
+Q 554.8032 92.6208 543.744 92.6208 
+L 64.512 92.6208 
+Q 53.4528 92.6208 53.4528 103.68 
+L 53.4528 472.32 
+Q 53.4528 483.3792 64.512 483.3792 
+z
+" clip-path="url(#pf26dd2683b)" style="fill: #10294b; stroke: #94a3b8; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 75.728391 409.225846 
+Q 304.128842 409.225846 530.293225 409.225846 
+" clip-path="url(#pf26dd2683b)" style="fill: none; stroke: #94a3b8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 521.493225 404.825846 
+L 530.293225 409.225846 
+L 521.493225 413.625846 
+z
+" clip-path="url(#pf26dd2683b)" style="fill: #94a3b8; stroke: #94a3b8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 139.556571 461.102766 
+Q 139.556571 287.999595 139.556571 117.132493 
+" clip-path="url(#pf26dd2683b)" style="fill: none; stroke: #94a3b8; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 135.156571 125.932493 
+L 139.556571 117.132493 
+L 143.956571 125.932493 
+z
+" clip-path="url(#pf26dd2683b)" style="fill: #94a3b8; stroke: #94a3b8; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 140.909585 407.749327 
+Q 238.301071 301.467746 332.671186 198.483334 
+" clip-path="url(#pf26dd2683b)" style="fill: none; stroke: #2f80ed; stroke-width: 4; stroke-linecap: round"/>
+    <path d="M 323.481929 201.998667 
+L 332.671186 198.483334 
+L 329.969898 207.943939 
+z
+" clip-path="url(#pf26dd2683b)" style="fill: #2f80ed; stroke: #2f80ed; stroke-width: 4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 181.028571 409.225846 
+C 181.028571 402.787828 179.529437 396.437378 176.650272 390.679037 
+C 173.771108 384.920696 169.590238 379.911111 164.439831 376.048291 
+" clip-path="url(#pf26dd2683b)" style="fill: none; stroke: #e5484d; stroke-width: 3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 617.472 280.6272 
+L 884.736 280.6272 
+Q 895.7952 280.6272 895.7952 269.568 
+L 895.7952 158.976 
+Q 895.7952 147.9168 884.736 147.9168 
+L 617.472 147.9168 
+Q 606.4128 147.9168 606.4128 158.976 
+L 606.4128 269.568 
+Q 606.4128 280.6272 617.472 280.6272 
+z
+" clip-path="url(#pf26dd2683b)" style="fill: #10294b; stroke: #f5a623; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 617.472 446.5152 
+L 884.736 446.5152 
+Q 895.7952 446.5152 895.7952 435.456 
+L 895.7952 324.864 
+Q 895.7952 313.8048 884.736 313.8048 
+L 617.472 313.8048 
+Q 606.4128 313.8048 606.4128 324.864 
+L 606.4128 435.456 
+Q 606.4128 446.5152 617.472 446.5152 
+z
+" clip-path="url(#pf26dd2683b)" style="fill: #10294b; stroke: #2f80ed; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 337.042286 409.225846 
+L 337.042286 193.713231 
+" clip-path="url(#pf26dd2683b)" style="fill: none; stroke-dasharray: 11.1,4.8; stroke-dashoffset: 0; stroke: #f5a623; stroke-width: 3"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 139.556571 409.225846 
+L 337.042286 409.225846 
+" clip-path="url(#pf26dd2683b)" style="fill: none; stroke-dasharray: 11.1,4.8; stroke-dashoffset: 0; stroke: #2eb67d; stroke-width: 3"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="460.8" y="45.922922" transform="rotate(-0 460.8 45.922922)">El plano complejo</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #94a3b8" x="460.8" y="83.91547" transform="rotate(-0 460.8 83.91547)">Un número complejo es un punto (o una flecha) con dos coordenadas</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #94a3b8" x="525.312" y="434.347609" transform="rotate(-0 525.312 434.347609)">real</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #94a3b8" x="171.812571" y="125.699188" transform="rotate(-0 171.812571 125.699188)">imag</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2f80ed" x="346.258286" y="180.721856" transform="rotate(-0 346.258286 180.721856)">z = 3 + 4j</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2eb67d" x="238.299429" y="434.285771" transform="rotate(-0 238.299429 434.285771)">a = 3 (parte real)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #f5a623" transform="translate(346.258286 296.888913)">b = 4</text>
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; fill: #f5a623" transform="translate(346.258286 315.132663)">(parte imaginaria)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2f80ed" x="173.787429" y="287.529257" transform="rotate(-0 173.787429 287.529257)">|z| = 5</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #e5484d" x="208.676571" y="388.695109" transform="rotate(-0 208.676571 388.695109)">θ = 53.13°</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(712.6165 206.212625)">j² = −1</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(697.264938 233.212625)">z = a + jb</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(652.743063 374.917656)">|z| = √(a² + b²) = √25 = 5</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(691.679469 393.989375)">θ = atan2(b, a)</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m5f27021b13" d="M 0 5.91608 
+C 1.568963 5.91608 3.073876 5.292724 4.1833 4.1833 
+C 5.292724 3.073876 5.91608 1.568963 5.91608 0 
+C 5.91608 -1.568963 5.292724 -3.073876 4.1833 -4.1833 
+C 3.073876 -5.292724 1.568963 -5.91608 0 -5.91608 
+C -1.568963 -5.91608 -3.073876 -5.292724 -4.1833 -4.1833 
+C -5.292724 -3.073876 -5.91608 -1.568963 -5.91608 0 
+C -5.91608 1.568963 -5.292724 3.073876 -4.1833 4.1833 
+C -3.073876 5.292724 -1.568963 5.91608 0 5.91608 
+z
+" style="stroke: #2f80ed"/>
+    </defs>
+    <g clip-path="url(#pf26dd2683b)">
+     <use xlink:href="#m5f27021b13" x="337.042286" y="193.713231" style="fill: #2f80ed; stroke: #2f80ed"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf26dd2683b">
+   <rect x="0" y="0" width="921.6" height="518.4"/>
+  </clipPath>
+ </defs>
+</svg>

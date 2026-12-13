@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T16:24:47.071400</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #0b1f3a"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.864 299.0592 
+L 165.888 299.0592 
+Q 176.9472 299.0592 176.9472 288 
+L 176.9472 177.408 
+Q 176.9472 166.3488 165.888 166.3488 
+L 36.864 166.3488 
+Q 25.8048 166.3488 25.8048 177.408 
+L 25.8048 288 
+Q 25.8048 299.0592 36.864 299.0592 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #10294b; stroke: #2f80ed; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 182.63835 232.704 
+Q 190.772179 232.704 195.551907 232.704 
+" clip-path="url(#p43b7b35115)" style="fill: none; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 186.751907 228.304 
+L 195.551907 232.704 
+L 186.751907 237.104 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #94a3b8; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 215.6544 299.0592 
+L 344.6784 299.0592 
+Q 355.7376 299.0592 355.7376 288 
+L 355.7376 177.408 
+Q 355.7376 166.3488 344.6784 166.3488 
+L 215.6544 166.3488 
+Q 204.5952 166.3488 204.5952 177.408 
+L 204.5952 288 
+Q 204.5952 299.0592 215.6544 299.0592 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #10294b; stroke: #f5a623; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 361.42875 232.704 
+Q 369.562579 232.704 374.342307 232.704 
+" clip-path="url(#p43b7b35115)" style="fill: none; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 365.542307 228.304 
+L 374.342307 232.704 
+L 365.542307 237.104 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #94a3b8; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 394.4448 299.0592 
+L 523.4688 299.0592 
+Q 534.528 299.0592 534.528 288 
+L 534.528 177.408 
+Q 534.528 166.3488 523.4688 166.3488 
+L 394.4448 166.3488 
+Q 383.3856 166.3488 383.3856 177.408 
+L 383.3856 288 
+Q 383.3856 299.0592 394.4448 299.0592 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #10294b; stroke: #f5a623; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 540.21915 232.704 
+Q 548.352979 232.704 553.132707 232.704 
+" clip-path="url(#p43b7b35115)" style="fill: none; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 544.332707 228.304 
+L 553.132707 232.704 
+L 544.332707 237.104 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #94a3b8; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 573.2352 299.0592 
+L 702.2592 299.0592 
+Q 713.3184 299.0592 713.3184 288 
+L 713.3184 177.408 
+Q 713.3184 166.3488 702.2592 166.3488 
+L 573.2352 166.3488 
+Q 562.176 166.3488 562.176 177.408 
+L 562.176 288 
+Q 562.176 299.0592 573.2352 299.0592 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #10294b; stroke: #2eb67d; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 719.00955 232.704 
+Q 727.143379 232.704 731.923107 232.704 
+" clip-path="url(#p43b7b35115)" style="fill: none; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+    <path d="M 723.123107 228.304 
+L 731.923107 232.704 
+L 723.123107 237.104 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #94a3b8; stroke: #94a3b8; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 752.0256 299.0592 
+L 881.0496 299.0592 
+Q 892.1088 299.0592 892.1088 288 
+L 892.1088 177.408 
+Q 892.1088 166.3488 881.0496 166.3488 
+L 752.0256 166.3488 
+Q 740.9664 166.3488 740.9664 177.408 
+L 740.9664 288 
+Q 740.9664 299.0592 752.0256 299.0592 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #10294b; stroke: #2eb67d; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 119.808 492.5952 
+L 801.792 492.5952 
+Q 812.8512 492.5952 812.8512 481.536 
+L 812.8512 407.808 
+Q 812.8512 396.7488 801.792 396.7488 
+L 119.808 396.7488 
+Q 108.7488 396.7488 108.7488 407.808 
+L 108.7488 481.536 
+Q 108.7488 492.5952 119.808 492.5952 
+z
+" clip-path="url(#p43b7b35115)" style="fill: #10294b; stroke: #e5484d; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="460.8" y="45.922922" transform="rotate(-0 460.8 45.922922)">El truco: probar e^(s·t)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #94a3b8" x="460.8" y="83.91547" transform="rotate(-0 460.8 83.91547)">Una ecuación diferencial se convierte en una ecuación de álgebra que ya sabes resolver</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(66.395688 228.753375)">Ecuación</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(59.316938 247.373375)">diferencial</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="101.376" y="346.832406" transform="rotate(-0 101.376 346.832406)">τ·dy/dt + y = 0</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(253.588275 228.473375)">Probar</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(237.680775 245.954781)">y = e^(s·t)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="280.1664" y="347.370688" transform="rotate(-0 280.1664 347.370688)">τ·s·e^(st) + e^(st) = 0</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(409.207581 228.473375)">Dividir entre</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(434.432738 246.542125)">e^(st)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="458.9568" y="347.996312" transform="rotate(-0 458.9568 347.996312)">τ·s + 1 = 0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(621.159387 228.753375)">Raíz</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(596.645169 246.549781)">(video #2)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="637.7472" y="347.431625" transform="rotate(-0 637.7472 347.431625)">s = −1/τ</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="816.5376" y="238.203375" transform="rotate(-0 816.5376 238.203375)">Solución</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="816.5376" y="346.825297" transform="rotate(-0 816.5376 346.825297)">y = e^(−t/τ)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="460.8" y="449.3445" transform="rotate(-0 460.8 449.3445)">Con 2.º orden: m·s² + c·s + k = 0  →  raíces −0.25 ± 1.98j (videos #2 y #3)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p43b7b35115">
+   <rect x="0" y="0" width="921.6" height="518.4"/>
+  </clipPath>
+ </defs>
+</svg>

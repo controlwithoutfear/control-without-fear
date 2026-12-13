@@ -1,0 +1,41 @@
+== 1. Derivada: tasa de cambio ==
+d/dt t^2 en t=3      : numérica 6.0000   fórmula 2t = 6.0000
+d/dt e^(2t) en t=0.5 : numérica 5.4366   fórmula 2e^(2t) = 5.4366
+d/dt sen(t) en t=0   : numérica 1.0000   fórmula cos(0) = 1.0000
+SymPy: d/dt e^(a t) = a e^(a t)  ✓
+
+== 2. Enfriamiento (Newton): dT/dt = -(T - T_amb)/tau, T(0) = 90, T_amb = 20, tau = 600 s ==
+SymPy dsolve: Eq(T(t), 20 + 70*exp(-t/600))
+Pendiente inicial dT/dt(0) = -(90-20)/600 = -0.1167 °C/s = -7.0 °C por minuto
+T(   0 s =  0.0 min) = 90.0000 °C
+T( 300 s =  5.0 min) = 62.4571 °C
+T( 600 s = 10.0 min) = 45.7516 °C
+T(1800 s = 30.0 min) = 23.4851 °C
+T(3600 s = 60.0 min) = 20.1735 °C
+solve_ivp (RK45) contra la fórmula: error máximo = 2.00e-09 °C
+Método de Euler: T(1800 s) exacto = 23.4851 °C
+   paso dt      T_euler(1800 s)   error
+    300 s           21.0938      2.3913
+     60 s           22.9674      0.5177
+     10 s           23.3981      0.0870
+      1 s           23.4764      0.0087
+
+== 3. Cuarto con calefactor: tau*dy/dt + y = K*u,  K = 0.2 °C/%, tau = 100 s, u = 50 %  (y = T - T_amb) ==
+y(100 s) = 6.3212 °C  -> T = 26.3212 °C   (solve_ivp: 6.3212)
+y(300 s) = 9.5021 °C  -> T = 29.5021 °C   (solve_ivp: 9.5021)
+y(500 s) = 9.9326 °C  -> T = 29.9326 °C   (solve_ivp: 9.9326)
+y(infinito) = K*u = 10.0 °C -> T final = 30.0 °C
+Tiempo para recorrer el 90 % del cambio: -tau ln(0.1) = 230.26 s
+
+== 4. Masa-resorte-amortiguador: m x'' + c x' + k x = F,  m = 1 kg, c = 0.5 N·s/m, k = 4 N/m ==
+Probar x = e^(st):  m s^2 + c s + k = 0  ->  raíces s = -0.2500 ± 1.9843j
+Frecuencia de oscilación = 1.9843 rad/s ; periodo = 2π/1.9843 = 3.1664 s ; decaimiento e^(-0.25 t)
+Respuesta libre x(0)=1: fórmula analítica contra solve_ivp, error máximo = 1.75e-10 m
+Con F = 1 N: valor final = F/k = 0.2500 m ; x(30 s) = 0.2501 m ; pico = 0.4183 m en t = 1.58 s
+python-control (verificación): pico = 0.4183 m ; diferencia máxima con solve_ivp = 6.69e-13 m
+
+== 5. Tanque de nivel NO lineal: A dh/dt = q_in - k*sqrt(h),  A = 2 m², k = 0.05 m^2.5/s, h(0) = 0 ==
+q_in = 0.1 m³/s: h(∞) = (q_in/k)² = 4.0 m ; simulación h(4000 s) = 4.0000 m ; h(200 s) = 3.1069 m ; h(1000 s) = 3.9943 m
+q_in = 0.2 m³/s: h(∞) = (q_in/k)² = 16.0 m ; simulación h(4000 s) = 16.0000 m ; h(200 s) = 8.9090 m ; h(1000 s) = 15.4785 m
+Con el doble de caudal, el nivel final se multiplica por 4 (no por 2): por eso es no lineal.
+Constante de tiempo linealizada alrededor de h = 4 m: tau = 2 A sqrt(h_ss)/k = 160 s (se deduce en el video #9)
