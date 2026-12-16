@@ -1,0 +1,28 @@
+== 1. Despejar una incógnita ==
+Lazo cerrado proporcional con planta de ganancia K: y = K*K_p*r/(K*K_p + 1)
+Con K = 0.8, Kp = 10, r = 1:  y = 0.8889   error e = r - y = 0.1111
+Calefactor necesario: u = (T_set - T_amb)/K = (30 - 20)/0.2 = 50.0 %
+
+== 2. Polinomios ==
+(s+1)(s+2)          -> coeficientes [1, 3, 2]
+(s+1)(s^2+2s+5)     -> coeficientes [1, 3, 7, 5]
+p(s)=s^3+6s^2+11s+6 -> p(2) = 60  (a mano: 8+24+22+6 = 60)
+Dividir p(s) entre (s+1): cociente [1.0, 5.0, 6.0], residuo [0.0]
+Raíces de s^2+5s+6 : [-3.0, -2.0]
+Raíces de p(s)      : [-3.0, -2.0, -1.0]
+1/(s+1) + 1/(s+2) = (2*s + 3)/((s + 1)*(s + 2))   (a s=1 vale 0.8333 = 5/6 = 0.8333)
+
+== 3. Ecuación cuadrática a s^2 + b s + c = 0: tres casos del discriminante D = b^2 - 4ac ==
+s^2+3s+2  D =   1  raíces = [-2.0, -1.0]  suma = -3.0 (=-b/a=-3.0)  producto = 2.0 (=c/a=2.0)
+s^2+2s+1  D =   0  raíces = [-1.0, -1.0]  suma = -2.0 (=-b/a=-2.0)  producto = 1.0 (=c/a=1.0)
+s^2+2s+5  D = -16  raíces = [(-1+2j), (-1-2j)]  suma = -2.0 (=-b/a=-2.0)  producto = 5.0 (=c/a=5.0)
+
+== 4. Cómo se mueven las raíces de s^2 + 2s + K cuando cambia K (solo álgebra) ==
+   K     D=4-4K    raíces
+  0.5      2.0    [-1.7071, -0.2929]
+  1.0      0.0    [-1.0, -1.0]
+  2.0     -4.0    [(-1-1j), (-1+1j)]
+  5.0    -16.0    [(-1-2j), (-1+2j)]
+ 10.0    -36.0    [(-1-3j), (-1+3j)]
+Para K = 0.5: -1 ± sqrt(0.5) = -1.7071 y -0.2929
+Para K = 5 : -1 ± 2j (parte real -1 constante mientras K > 1)
