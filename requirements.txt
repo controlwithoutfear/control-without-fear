@@ -2,4 +2,5 @@
 numpy
 matplotlib
 control
+sympy   # video 002
 # manim  # only if you want to render the animations (needs ffmpeg; see Manim docs)

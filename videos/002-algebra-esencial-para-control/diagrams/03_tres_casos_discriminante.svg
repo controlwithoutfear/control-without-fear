@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="518.4pt" viewBox="0 0 921.6 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T14:41:58.278409</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 921.6 518.4 
+L 921.6 0 
+L 0 0 
+z
+" style="fill: #0b1f3a"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.08 464.9472 
+L 294.912 464.9472 
+Q 305.9712 464.9472 305.9712 453.888 
+L 305.9712 140.544 
+Q 305.9712 129.4848 294.912 129.4848 
+L 46.08 129.4848 
+Q 35.0208 129.4848 35.0208 140.544 
+L 35.0208 453.888 
+Q 35.0208 464.9472 46.08 464.9472 
+z
+" clip-path="url(#pe481e69f26)" style="fill: #10294b; stroke: #2eb67d; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 345.6 464.9472 
+L 594.432 464.9472 
+Q 605.4912 464.9472 605.4912 453.888 
+L 605.4912 140.544 
+Q 605.4912 129.4848 594.432 129.4848 
+L 345.6 129.4848 
+Q 334.5408 129.4848 334.5408 140.544 
+L 334.5408 453.888 
+Q 334.5408 464.9472 345.6 464.9472 
+z
+" clip-path="url(#pe481e69f26)" style="fill: #10294b; stroke: #f5a623; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 645.12 464.9472 
+L 893.952 464.9472 
+Q 905.0112 464.9472 905.0112 453.888 
+L 905.0112 140.544 
+Q 905.0112 129.4848 893.952 129.4848 
+L 645.12 129.4848 
+Q 634.0608 129.4848 634.0608 140.544 
+L 634.0608 453.888 
+Q 634.0608 464.9472 645.12 464.9472 
+z
+" clip-path="url(#pe481e69f26)" style="fill: #10294b; stroke: #e5484d; stroke-width: 2.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 26px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="460.8" y="46.442922" transform="rotate(-0 460.8 46.442922)">Cuadrática a·s² + b·s + c = 0</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #94a3b8" x="460.8" y="83.999845" transform="rotate(-0 460.8 83.999845)">s = (−b ± √D) / (2a),   D = b² − 4ac</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2eb67d" x="170.496" y="183.719531" transform="rotate(-0 170.496 183.719531)">D &gt; 0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="170.496" y="234.773813" transform="rotate(-0 170.496 234.773813)">dos raíces reales</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(109.613188 341.007687)">s² + 3s + 2</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(139.894438 369.018625)">D = 1</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(76.78975 394.992062)">s = −1  y  s = −2</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f5a623" x="470.016" y="183.719531" transform="rotate(-0 470.016 183.719531)">D = 0</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="470.016" y="234.773813" transform="rotate(-0 470.016 234.773813)">una raíz doble</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(409.133188 341.007687)">s² + 2s + 1</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(439.414438 369.007687)">D = 0</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(385.88475 396.007687)">s = −1  (doble)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #e5484d" x="769.536" y="183.719531" transform="rotate(-0 769.536 183.719531)">D &lt; 0</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f8fafc" x="769.536" y="233.126937" transform="rotate(-0 769.536 233.126937)">dos raíces complejas</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(708.653188 341.007687)">s² + 2s + 5</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(723.596938 368.998312)">D = −16</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; fill: #f8fafc" transform="translate(707.176625 395.168625)">s = −1 ± 2j</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe481e69f26">
+   <rect x="0" y="0" width="921.6" height="518.4"/>
+  </clipPath>
+ </defs>
+</svg>
